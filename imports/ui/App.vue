@@ -1,10 +1,9 @@
 <script setup>
-import AppMenu from './components/AppMenu.vue'
+import { RouterView } from 'vue-router';
 </script>
 
 <template>
-  <div class="p-8">
-    <AppMenu />
-    <router-view />
+  <div class="min-h-screen bg-gray-50">
+    <RouterView />
   </div>
 </template>

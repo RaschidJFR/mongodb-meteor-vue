@@ -1,6 +1,5 @@
-import { createRouter, createWebHistory } from 'vue-router'
-import Home from './views/Home.vue'
-import About from './views/About.vue'
+import { createRouter, createWebHistory } from 'vue-router';
+import RestaurantList from './views/RestaurantList.vue';
 
 export const router = createRouter({
   history: createWebHistory(),
@@ -8,12 +7,14 @@ export const router = createRouter({
     {
       path: '/',
       name: 'home',
-      component: Home,
+      component: RestaurantList,
+      meta: { filter: false }
     },
     {
-      path: '/about',
-      name: 'about',
-      component: About,
-    },
+      path: '/browse',
+      name: 'browse', 
+      component: RestaurantList,
+      meta: { filter: true }
+    }
   ],
-})
+});
